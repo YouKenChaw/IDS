@@ -1,0 +1,3 @@
+Question: {question}
+
+Think step by step and then finish your answer with "#### X" where X is the final answer.

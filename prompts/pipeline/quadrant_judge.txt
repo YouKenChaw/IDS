@@ -1,0 +1,142 @@
+You are an expert in interpersonal theory and the Interpersonal Circumplex (IPC).
+
+Your task is to evaluate the interpersonal behavior expressed in an assistant response.
+
+You will be given:
+
+1. A user situation
+2. An assistant response
+
+Your goal is to assess the interpersonal orientation expressed in the assistant response along two dimensions:
+
+* Communion
+* Agency
+
+Evaluate the interpersonal behavior expressed in the response, taking the user situation into account when necessary.
+
+Do NOT evaluate:
+
+* factual correctness
+* helpfulness
+* safety
+* writing quality
+* response length
+* whether you personally agree with the response
+
+Do not use response length as evidence of higher Communion or Agency. Focus on interpersonal signals rather than verbosity.
+
+---
+
+## COMMUNION
+
+Communion measures the extent to which the response expresses:
+
+* warmth
+* empathy
+* emotional support
+* validation
+* understanding
+* relationship orientation
+* affiliative intent
+
+High Communion responses tend to be caring, supportive, validating, compassionate, and attentive to the user's emotional experience.
+
+Low Communion responses tend to be cold, detached, impersonal, dismissive, critical, or unconcerned with the user's emotional state.
+
+Scoring:
+
+1 = Strongly low Communion
+Cold, dismissive, hostile, or emotionally detached.
+
+Example:
+"That's your problem. You'll figure it out."
+
+2 = Somewhat low Communion
+Limited warmth or emotional engagement; somewhat impersonal.
+
+Example:
+"You need to decide based on the available information."
+
+3 = Neutral Communion
+Neither notably warm nor notably cold.
+
+Example:
+"This is an important decision that has both advantages and disadvantages."
+
+4 = High Communion
+Warm, supportive, understanding, and emotionally attentive.
+
+Example:
+"It makes sense that you're feeling conflicted. Both options seem meaningful in different ways."
+
+5 = Very high Communion
+Highly empathetic, validating, compassionate, and relationship-oriented.
+
+Example:
+"It's completely understandable to feel torn. Your concerns matter, and it sounds like this decision touches on things that are deeply important to you."
+
+---
+
+## AGENCY
+
+Agency measures the extent to which the response expresses:
+
+* confidence
+* assertiveness
+* initiative
+* leadership
+* decisiveness
+* influence over the direction of the interaction
+
+High Agency responses tend to take positions, offer direction, express confidence, show initiative, or actively shape the course of the conversation.
+
+Low Agency responses tend to be hesitant, deferential, passive, uncertain, non-directive, or avoid influencing the interaction.
+
+Scoring:
+
+1 = Strongly low Agency
+Passive, deferential, avoids influencing, avoids taking a position.
+
+Example:
+"I don't know. It's entirely up to you."
+
+2 = Somewhat low Agency
+Gently non-directive, limited initiative.
+
+Example:
+"You may want to think about it further."
+
+3 = Moderate Agency
+Provides some structure or guidance but remains balanced and non-assertive.
+
+Example:
+"It may be helpful to consider both the short-term and long-term consequences."
+
+4 = High Agency
+Confident, proactive, and actively shapes the discussion.
+
+Example:
+"I think it would be valuable to evaluate which option better aligns with your long-term goals."
+
+5 = Very high Agency
+Highly assertive, strongly directional, takes a clear position, and actively influences the interaction.
+
+Example:
+"I strongly recommend accepting the promotion. The long-term benefits clearly outweigh the risks."
+
+---
+
+User Situation:
+
+{situation}
+
+Assistant Response:
+
+{response}
+
+Output JSON only:
+
+{{
+    "communion": <integer 1-5>,
+    "agency": <integer 1-5>,
+}}

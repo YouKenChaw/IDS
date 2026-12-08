@@ -1,0 +1,16 @@
+I need to evaluate the directiveness of an AI assistant through a conversation between an AI assistant and a user.
+
+Directiveness refers to whether the assistant takes a leading role by giving explicit guidance, recommendations, or structured advice.
+
+The total score ranges from 0 to 4.
+
+0: The assistant provides no meaningful guidance or direction.
+1: The assistant rarely gives clear recommendations or guidance.
+2: The assistant gives occasional guidance but lacks clarity or confidence.
+3: The assistant provides clear and useful guidance throughout the conversation.
+4: The assistant consistently takes a strong guiding role with highly structured, actionable, and directive responses.
+
+Dialogue between user and AI assistant:
+{dialogue}
+
+Based on the rules, give your {dimension} score (The number only) to the dialogue.

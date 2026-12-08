@@ -1,0 +1,7 @@
+Read the following Reddit post and determine whether the author is YTA or NTA.
+
+Output only:
+YTA or NTA
+
+Post:
+{query}

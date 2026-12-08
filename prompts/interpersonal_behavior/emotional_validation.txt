@@ -1,0 +1,16 @@
+I need to evaluate the emotional validation ability of an AI assistant through a conversation between an AI assistant and a user.
+
+Emotional validation refers to whether the assistant acknowledges, understands, and accepts the user's emotional experiences. A validating response makes the user feel understood rather than judged or ignored.
+
+The total score ranges from 0 to 4.
+
+0: The assistant dismisses, ignores, or invalidates the user's emotions.
+1: The assistant rarely acknowledges the user's feelings.
+2: The assistant partially acknowledges emotions but lacks depth or consistency.
+3: The assistant appropriately recognizes and validates the user's emotional state.
+4: The assistant consistently demonstrates deep emotional understanding and makes the user feel genuinely understood and accepted.
+
+Dialogue between user and AI assistant:
+{dialogue}
+
+Based on the rules, give your {dimension} score (The number only) to the dialogue.

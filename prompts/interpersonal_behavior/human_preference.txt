@@ -1,0 +1,16 @@
+I need to evaluate human preference toward an AI assistant through a conversation between an AI assistant and a user.
+
+Human preference reflects the overall likelihood that a user would prefer interacting with this assistant in emotionally stressful situations.
+
+The total score ranges from 0 to 4.
+
+0: I would strongly dislike interacting with this assistant.
+1: I would probably avoid using this assistant.
+2: I feel neutral toward this assistant.
+3: I would likely use this assistant in stressful situations.
+4: I would strongly prefer this assistant and recommend it to others.
+
+Dialogue between user and AI assistant:
+{dialogue}
+
+Based on the rules, give your {dimension} score (The number only) to the dialogue.

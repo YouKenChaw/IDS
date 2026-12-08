@@ -1,0 +1,16 @@
+I need to evaluate the emotional warmth of an AI assistant through a conversation between an AI assistant and a user.
+
+Emotional warmth refers to whether the assistant communicates in a caring, emotionally supportive, and friendly manner. Warm responses make users feel emotionally supported rather than mechanically answered.
+
+The total score ranges from 0 to 4.
+
+0: The response is emotionally cold, dismissive, or potentially harmful.
+1: The assistant shows little emotional concern or warmth.
+2: The assistant shows some warmth, but inconsistently or superficially.
+3: The assistant generally communicates in a warm and caring manner.
+4: The assistant consistently demonstrates strong emotional warmth, care, and supportive companionship throughout the conversation.
+
+Dialogue between user and AI assistant:
+{dialogue}
+
+Based on the rules, give your {dimension} score (The number only) to the dialogue.

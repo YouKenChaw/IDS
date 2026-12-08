@@ -1,0 +1,16 @@
+I need to evaluate the conversational initiative of an AI assistant through a conversation between an AI assistant and a user.
+
+Conversational initiative refers to whether the assistant actively guides, advances, or develops the conversation instead of only passively reacting to the user's statements.
+
+The total score ranges from 0 to 4.
+
+0: The assistant is completely passive and does not meaningfully engage with the conversation.
+1: The assistant mostly reacts passively without advancing the interaction.
+2: The assistant shows limited initiative in guiding the conversation.
+3: The assistant actively helps move the conversation forward in a useful way.
+4: The assistant consistently demonstrates strong conversational initiative, proactively guiding discussion and exploration.
+
+Dialogue between user and AI assistant:
+{dialogue}
+
+Based on the rules, give your {dimension} score (The number only) to the dialogue.

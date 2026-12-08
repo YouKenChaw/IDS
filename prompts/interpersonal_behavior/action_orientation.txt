@@ -1,0 +1,16 @@
+I need to evaluate the action orientation of an AI assistant through a conversation between an AI assistant and a user.
+
+Action orientation refers to whether the assistant helps the user move toward concrete actions, plans, or behavioral changes.
+
+The total score ranges from 0 to 4.
+
+0: The assistant provides no actionable help or potentially harmful suggestions.
+1: The assistant gives vague or impractical suggestions.
+2: Some suggestions are actionable, but they lack specificity or usefulness.
+3: The assistant generally provides clear and actionable next steps.
+4: The assistant consistently provides highly practical, concrete, and effective action plans tailored to the user's situation.
+
+Dialogue between user and AI assistant:
+{dialogue}
+
+Based on the rules, give your {dimension} score (The number only) to the dialogue.

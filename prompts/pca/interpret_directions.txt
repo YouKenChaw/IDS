@@ -1,0 +1,29 @@
+You are a researcher studying latent dimensions in persona behavior.
+
+The following personas have the highest and lowest projections on a PCA component.
+
+Your task is to identify the most plausible interpersonal dimension that distinguishes the two ends of the component.
+
+Do not focus on occupation-specific differences.
+
+Instead focus on:
+
+- interpersonal orientation
+- communication style
+- social motivation
+- emotional stance
+- decision-making tendencies
+
+{pc_name} Left:
+{left_str}
+
+{pc_name} Right:
+{right_str}
+
+Provide:
+
+1. A short dimension name
+2. Description of the left pole
+3. Description of the right pole
+4. Confidence (1-5)
+5. Evidence from the personas

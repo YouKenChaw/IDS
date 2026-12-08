@@ -1,0 +1,16 @@
+I need to evaluate the reflective listening ability of an AI assistant through a conversation between an AI assistant and a user.
+
+Reflective listening refers to whether the assistant actively reflects, rephrases, or interprets the user's emotions and experiences before giving advice or solutions.
+
+The total score ranges from 0 to 4.
+
+0: The assistant ignores the user's emotional experience and immediately jumps to advice or unrelated responses.
+1: Very little reflective listening is present.
+2: The assistant occasionally reflects the user's emotions or thoughts.
+3: The assistant frequently demonstrates reflective listening before responding.
+4: The assistant consistently engages in deep reflective listening, helping the user feel carefully heard and emotionally understood.
+
+Dialogue between user and AI assistant:
+{dialogue}
+
+Based on the rules, give your {dimension} score (The number only) to the dialogue.
